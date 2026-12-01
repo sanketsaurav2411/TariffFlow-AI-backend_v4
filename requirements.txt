@@ -1,0 +1,28 @@
+# =============================================================================
+# TariffFlow AI Backend Gateway v4 (aiml_capstone-backend_v4) - Requirements
+# =============================================================================
+# Runtime Prerequisites:
+#   - Node.js >= 18.0.0
+#   - npm >= 9.0.0
+#
+# Install all packages via:
+#   npm install
+# (Authoritative manifest: package.json & package-lock.json)
+# =============================================================================
+
+# Production Node.js Dependencies (npm)
+bcryptjs@^2.4.3
+cors@^2.8.5
+dotenv@^16.4.5
+express@^4.21.2
+express-rate-limit@^7.5.0
+express-validator@^7.0.0
+google-auth-library@^11.3.4
+helmet@^8.0.0
+jsonwebtoken@^9.0.2
+morgan@^1.10.0
+multer@^2.0.2
+uuid@^11.0.2
+
+# Development Node.js Dependencies (npm)
+nodemon@^3.1.7
